@@ -1,0 +1,26 @@
+body {
+  background-color: #f0f8ff;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+h1 {
+  color: navy;
+}
+
+.box1 {
+  background-color: lightblue;
+  padding: 20px;
+  margin: 10px;
+}
+
+.box2 {
+  text-align: center;
+  margin: 10px;
+}
+
+.box3 {
+  background-color: lightgray;
+  padding: 20px;
+  margin: 10px;
+}
